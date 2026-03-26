@@ -1,0 +1,30 @@
+3rdparty/libwebp/CMakeFiles/libwebp.dir/src/dsp/yuv.c.obj: \
+ F:\opencv-4.5.5\3rdparty\libwebp\src\dsp\yuv.c \
+ F:/opencv-4.5.5/3rdparty/libwebp/src/dsp/yuv.h \
+ F:/opencv-4.5.5/3rdparty/libwebp/src/dsp/dsp.h \
+ F:/opencv-4.5.5/3rdparty/libwebp/src/webp/types.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/lib/gcc/x86_64-w64-mingw32/12.2.0/include/stddef.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/stddef.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/corecrt.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/inttypes.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/lib/gcc/x86_64-w64-mingw32/12.2.0/include/stdint.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/stdint.h \
+ F:/opencv-4.5.5/3rdparty/libwebp/src/dec/vp8_dec.h \
+ F:/opencv-4.5.5/3rdparty/libwebp/src/webp/decode.h \
+ F:/opencv-4.5.5/3rdparty/libwebp/src/webp/types.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/assert.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/stdlib.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/lib/gcc/x86_64-w64-mingw32/12.2.0/include-fixed/limits.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/lib/gcc/x86_64-w64-mingw32/12.2.0/include-fixed/syslimits.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/limits.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/malloc.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/lib/gcc/x86_64-w64-mingw32/12.2.0/include/mm_malloc.h \
+ C:/PROGRA~1/MIFA7F~1/mingw64/x86_64-w64-mingw32/include/errno.h

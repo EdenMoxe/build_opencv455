@@ -1,0 +1,22 @@
+#use_cache "F:/opencv-4.5.5/.cache"
+#match_hash_in_cmake_cache "OCV_DOWNLOAD_ADE_HASH_3rdparty_ade_v0_1_1f_zip"
+#do_copy "opencv_videoio_ffmpeg.dll" "eece4ec8304188117ffc7d5dfd0fc0ae" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/4d348507d156ec797a88a887cfa7f9129a35afac/ffmpeg/opencv_videoio_ffmpeg.dll" "F:/opencv-4.5.5/build/3rdparty/ffmpeg"
+#check_md5 "F:/opencv-4.5.5/build/3rdparty/ffmpeg/opencv_videoio_ffmpeg.dll"
+#match_md5 "F:/opencv-4.5.5/build/3rdparty/ffmpeg/opencv_videoio_ffmpeg.dll" "eece4ec8304188117ffc7d5dfd0fc0ae"
+#do_copy "opencv_videoio_ffmpeg_64.dll" "20deefbfe023c8b8d11a52e5a6527c6a" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/4d348507d156ec797a88a887cfa7f9129a35afac/ffmpeg/opencv_videoio_ffmpeg_64.dll" "F:/opencv-4.5.5/build/3rdparty/ffmpeg"
+#check_md5 "F:/opencv-4.5.5/build/3rdparty/ffmpeg/opencv_videoio_ffmpeg_64.dll"
+#match_md5 "F:/opencv-4.5.5/build/3rdparty/ffmpeg/opencv_videoio_ffmpeg_64.dll" "20deefbfe023c8b8d11a52e5a6527c6a"
+#do_copy "ffmpeg_version.cmake" "8862c87496e2e8c375965e1277dee1c7" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/4d348507d156ec797a88a887cfa7f9129a35afac/ffmpeg/ffmpeg_version.cmake" "F:/opencv-4.5.5/build/3rdparty/ffmpeg"
+#check_md5 "F:/opencv-4.5.5/build/3rdparty/ffmpeg/ffmpeg_version.cmake"
+#mismatch_md5 "F:/opencv-4.5.5/build/3rdparty/ffmpeg/ffmpeg_version.cmake" "1c12632904ef677c1cc2f0887f3d154c"
+#check_md5 "F:/opencv-4.5.5/.cache/ffmpeg/8862c87496e2e8c375965e1277dee1c7-ffmpeg_version.cmake"
+#mismatch_md5 "F:/opencv-4.5.5/.cache/ffmpeg/8862c87496e2e8c375965e1277dee1c7-ffmpeg_version.cmake" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "F:/opencv-4.5.5/.cache/ffmpeg/8862c87496e2e8c375965e1277dee1c7-ffmpeg_version.cmake"
+#cmake_download "F:/opencv-4.5.5/.cache/ffmpeg/8862c87496e2e8c375965e1277dee1c7-ffmpeg_version.cmake" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/4d348507d156ec797a88a887cfa7f9129a35afac/ffmpeg/ffmpeg_version.cmake"
+#try 1
+# timeout on name lookup is not supported
+# getaddrinfo(3) failed for raw.githubusercontent.com:443
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection 0
+# 
+

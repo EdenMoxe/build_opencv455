@@ -1,0 +1,1 @@
+-I"F:/opencv-4.5.5/build" -I"F:/opencv-4.5.5/modules/core/include" -I"F:/opencv-4.5.5/build/modules/core" -I"F:/opencv-4.5.5/3rdparty/zlib" -I"F:/opencv-4.5.5/build/3rdparty/zlib" -I"F:/opencv-4.5.5/3rdparty/include/opencl/1.2"

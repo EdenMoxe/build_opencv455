@@ -1,0 +1,1 @@
+-I"F:/opencv-4.5.5/build/3rdparty/openexr" -I"F:/opencv-4.5.5/3rdparty/openexr/IlmImf" -I"F:/opencv-4.5.5/3rdparty/openexr/Imath" -I"F:/opencv-4.5.5/3rdparty/openexr/IlmThread" -I"F:/opencv-4.5.5/3rdparty/openexr/Iex" -I"F:/opencv-4.5.5/3rdparty/openexr/Half" -I"F:/opencv-4.5.5/build/3rdparty/zlib" -I"F:/opencv-4.5.5/3rdparty/zlib" -I"F:/opencv-4.5.5/build"

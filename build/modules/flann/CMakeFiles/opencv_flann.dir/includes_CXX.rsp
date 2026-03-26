@@ -1,0 +1,1 @@
+-I"F:/opencv-4.5.5/build" -I"F:/opencv-4.5.5/modules/flann/include" -I"F:/opencv-4.5.5/build/modules/flann" -I"F:/opencv-4.5.5/modules/core/include"

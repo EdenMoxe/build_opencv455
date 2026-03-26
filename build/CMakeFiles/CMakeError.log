@@ -1,0 +1,476 @@
+Build output check failed:
+    Regex: 'argument .* is not valid'
+    Output line: 'cc1.exe: warning: '-Werror=' argument '-Werror=non-virtual-dtor' is not valid for C'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type  -Werror=non-virtual-dtor'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_a05b1/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_a05b1.dir\build.make CMakeFiles/cmTC_a05b1.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a05b1.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Werror=return-type  -Werror=non-virtual-dtor -o CMakeFiles\cmTC_a05b1.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+cc1.exe: warning: '-Werror=' argument '-Werror=non-virtual-dtor' is not valid for C
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking C executable cmTC_a05b1.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_a05b1.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_a05b1.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_a05b1.dir/objects.a @CMakeFiles\cmTC_a05b1.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_a05b1.dir/objects.a -Wl,--no-whole-archive -o cmTC_a05b1.exe -Wl,--out-implib,libcmTC_a05b1.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_a05b1.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus.exe: warning: command-line option '-Wmissing-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations  -Wmissing-prototypes'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_b5793/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_b5793.dir\build.make CMakeFiles/cmTC_b5793.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_b5793.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -O3 -DNDEBUG -std=c++11    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations  -Wmissing-prototypes -o CMakeFiles\cmTC_b5793.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+cc1plus.exe: warning: command-line option '-Wmissing-prototypes' is valid for C/ObjC but not for C++
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking CXX executable cmTC_b5793.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_b5793.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_b5793.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_b5793.dir/objects.a @CMakeFiles\cmTC_b5793.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_b5793.dir/objects.a -Wl,--no-whole-archive -o cmTC_b5793.exe -Wl,--out-implib,libcmTC_b5793.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_b5793.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus.exe: warning: command-line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations  -Wstrict-prototypes'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_3fc61/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_3fc61.dir\build.make CMakeFiles/cmTC_3fc61.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_3fc61.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -O3 -DNDEBUG -std=c++11    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations  -Wstrict-prototypes -o CMakeFiles\cmTC_3fc61.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+cc1plus.exe: warning: command-line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking CXX executable cmTC_3fc61.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_3fc61.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_3fc61.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_3fc61.dir/objects.a @CMakeFiles\cmTC_3fc61.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_3fc61.dir/objects.a -Wl,--no-whole-archive -o cmTC_3fc61.exe -Wl,--out-implib,libcmTC_3fc61.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_3fc61.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command-line option '-Wsign-promo' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow  -Wsign-promo'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_428cf/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_428cf.dir\build.make CMakeFiles/cmTC_428cf.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_428cf.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow  -Wsign-promo -o CMakeFiles\cmTC_428cf.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+cc1.exe: warning: command-line option '-Wsign-promo' is valid for C++/ObjC++ but not for C
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking C executable cmTC_428cf.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_428cf.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_428cf.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_428cf.dir/objects.a @CMakeFiles\cmTC_428cf.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_428cf.dir/objects.a -Wl,--no-whole-archive -o cmTC_428cf.exe -Wl,--out-implib,libcmTC_428cf.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_428cf.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command-line option '-Wsuggest-override' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wsuggest-override'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_1b8d1/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_1b8d1.dir\build.make CMakeFiles/cmTC_1b8d1.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_1b8d1.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wsuggest-override -o CMakeFiles\cmTC_1b8d1.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+cc1.exe: warning: command-line option '-Wsuggest-override' is valid for C++/ObjC++ but not for C
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking C executable cmTC_1b8d1.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_1b8d1.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_1b8d1.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_1b8d1.dir/objects.a @CMakeFiles\cmTC_1b8d1.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_1b8d1.dir/objects.a -Wl,--no-whole-archive -o cmTC_1b8d1.exe -Wl,--out-implib,libcmTC_1b8d1.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_1b8d1.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command-line option '-Wno-delete-non-virtual-dtor' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wno-delete-non-virtual-dtor'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_d6185/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_d6185.dir\build.make CMakeFiles/cmTC_d6185.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_d6185.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wno-delete-non-virtual-dtor -o CMakeFiles\cmTC_d6185.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+cc1.exe: warning: command-line option '-Wno-delete-non-virtual-dtor' is valid for C++/ObjC++ but not for C
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking C executable cmTC_d6185.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_d6185.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_d6185.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_d6185.dir/objects.a @CMakeFiles\cmTC_d6185.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_d6185.dir/objects.a -Wl,--no-whole-archive -o cmTC_d6185.exe -Wl,--out-implib,libcmTC_d6185.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_d6185.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: note: unrecognized command-line option '-Wno-unnamed-type-template-args' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor  -Wno-unnamed-type-template-args'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_2618b/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_2618b.dir\build.make CMakeFiles/cmTC_2618b.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_2618b.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -O3 -DNDEBUG -std=c++11    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor  -Wno-unnamed-type-template-args -o CMakeFiles\cmTC_2618b.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1plus.exe: note: unrecognized command-line option '-Wno-unnamed-type-template-args' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_2618b.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_2618b.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_2618b.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_2618b.dir/objects.a @CMakeFiles\cmTC_2618b.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_2618b.dir/objects.a -Wl,--no-whole-archive -o cmTC_2618b.exe -Wl,--out-implib,libcmTC_2618b.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_2618b.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: note: unrecognized command-line option '-Wno-unnamed-type-template-args' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wno-unnamed-type-template-args'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_68fa2/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_68fa2.dir\build.make CMakeFiles/cmTC_68fa2.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_68fa2.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wno-unnamed-type-template-args -o CMakeFiles\cmTC_68fa2.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1.exe: note: unrecognized command-line option '-Wno-unnamed-type-template-args' may have been intended to silence earlier diagnostics
+Linking C executable cmTC_68fa2.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_68fa2.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_68fa2.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_68fa2.dir/objects.a @CMakeFiles\cmTC_68fa2.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_68fa2.dir/objects.a -Wl,--no-whole-archive -o cmTC_68fa2.exe -Wl,--out-implib,libcmTC_68fa2.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_68fa2.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command-line option '-fvisibility-inlines-hidden' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden  -fvisibility-inlines-hidden'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_c921e/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_c921e.dir\build.make CMakeFiles/cmTC_c921e.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c921e.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden  -fvisibility-inlines-hidden -o CMakeFiles\cmTC_c921e.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+cc1.exe: warning: command-line option '-fvisibility-inlines-hidden' is valid for C++/ObjC++ but not for C
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking C executable cmTC_c921e.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_c921e.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_c921e.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_c921e.dir/objects.a @CMakeFiles\cmTC_c921e.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\cmTC_c921e.dir/objects.a -Wl,--no-whole-archive -o cmTC_c921e.exe -Wl,--out-implib,libcmTC_c921e.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_c921e.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: note: unrecognized command-line option '-Wno-shorten-64-to-32' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-shorten-64-to-32'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_3070d/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_3070d.dir\build.make CMakeFiles/cmTC_3070d.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3070d.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG    -Wno-shorten-64-to-32 -o CMakeFiles\cmTC_3070d.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1.exe: note: unrecognized command-line option '-Wno-shorten-64-to-32' may have been intended to silence earlier diagnostics
+Linking C executable cmTC_3070d.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_3070d.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_3070d.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_3070d.dir/objects.a @CMakeFiles\cmTC_3070d.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe    -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_3070d.dir/objects.a -Wl,--no-whole-archive -o cmTC_3070d.exe -Wl,--out-implib,libcmTC_3070d.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_3070d.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus.exe: warning: command-line option '-Wno-missing-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-missing-prototypes'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_cb0ff/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_cb0ff.dir\build.make CMakeFiles/cmTC_cb0ff.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_cb0ff.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-missing-declarations -Wno-unused-parameter  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-missing-prototypes -o CMakeFiles\cmTC_cb0ff.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+cc1plus.exe: warning: command-line option '-Wno-missing-prototypes' is valid for C/ObjC but not for C++
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+Linking CXX executable cmTC_cb0ff.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_cb0ff.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_cb0ff.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_cb0ff.dir/objects.a @CMakeFiles\cmTC_cb0ff.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-missing-declarations -Wno-unused-parameter  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_cb0ff.dir/objects.a -Wl,--no-whole-archive -o cmTC_cb0ff.exe -Wl,--out-implib,libcmTC_cb0ff.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_cb0ff.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: note: unrecognized command-line option '-Wno-implicit-const-int-float-conversion' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-implicit-const-int-float-conversion'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_121ee/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_121ee.dir\build.make CMakeFiles/cmTC_121ee.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_121ee.dir/src.c.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe   -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG    -Wno-implicit-const-int-float-conversion -o CMakeFiles\cmTC_121ee.dir\src.c.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.c:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1.exe: note: unrecognized command-line option '-Wno-implicit-const-int-float-conversion' may have been intended to silence earlier diagnostics
+Linking C executable cmTC_121ee.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_121ee.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_121ee.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_121ee.dir/objects.a @CMakeFiles\cmTC_121ee.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\gcc.exe    -fsigned-char -W -Wall -Werror=return-type -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_121ee.dir/objects.a -Wl,--no-whole-archive -o cmTC_121ee.exe -Wl,--out-implib,libcmTC_121ee.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_121ee.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: note: unrecognized command-line option '-Wno-inconsistent-missing-override' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-inconsistent-missing-override'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_d942d/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_d942d.dir\build.make CMakeFiles/cmTC_d942d.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_d942d.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-inconsistent-missing-override -o CMakeFiles\cmTC_d942d.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1plus.exe: note: unrecognized command-line option '-Wno-inconsistent-missing-override' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_d942d.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_d942d.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_d942d.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_d942d.dir/objects.a @CMakeFiles\cmTC_d942d.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_d942d.dir/objects.a -Wl,--no-whole-archive -o cmTC_d942d.exe -Wl,--out-implib,libcmTC_d942d.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_d942d.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: note: unrecognized command-line option '-Wno-implicit-const-int-float-conversion' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-implicit-const-int-float-conversion'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_d4065/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_d4065.dir\build.make CMakeFiles/cmTC_d4065.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_d4065.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-delete-non-virtual-dtor -Wno-comment -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override -Wno-implicit-fallthrough -Wno-tautological-compare -Wno-reorder -Wno-unused-result  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-implicit-const-int-float-conversion -o CMakeFiles\cmTC_d4065.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1plus.exe: note: unrecognized command-line option '-Wno-implicit-const-int-float-conversion' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_d4065.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_d4065.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_d4065.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_d4065.dir/objects.a @CMakeFiles\cmTC_d4065.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-delete-non-virtual-dtor -Wno-comment -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override -Wno-implicit-fallthrough -Wno-tautological-compare -Wno-reorder -Wno-unused-result  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_d4065.dir/objects.a -Wl,--no-whole-archive -o cmTC_d4065.exe -Wl,--out-implib,libcmTC_d4065.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_d4065.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: note: unrecognized command-line option '-Wno-tautological-undefined-compare' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-tautological-undefined-compare'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_9fa24/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_9fa24.dir\build.make CMakeFiles/cmTC_9fa24.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_9fa24.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-tautological-undefined-compare -o CMakeFiles\cmTC_9fa24.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1plus.exe: note: unrecognized command-line option '-Wno-tautological-undefined-compare' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_9fa24.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_9fa24.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_9fa24.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_9fa24.dir/objects.a @CMakeFiles\cmTC_9fa24.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_9fa24.dir/objects.a -Wl,--no-whole-archive -o cmTC_9fa24.exe -Wl,--out-implib,libcmTC_9fa24.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_9fa24.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: note: unrecognized command-line option '-Wno-shorten-64-to-32' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-shorten-64-to-32'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_9d5fe/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_9d5fe.dir\build.make CMakeFiles/cmTC_9d5fe.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_9d5fe.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-shorten-64-to-32 -o CMakeFiles\cmTC_9d5fe.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1plus.exe: note: unrecognized command-line option '-Wno-shorten-64-to-32' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_9d5fe.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_9d5fe.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_9d5fe.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_9d5fe.dir/objects.a @CMakeFiles\cmTC_9d5fe.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_9d5fe.dir/objects.a -Wl,--no-whole-archive -o cmTC_9d5fe.exe -Wl,--out-implib,libcmTC_9d5fe.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_9d5fe.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: note: unrecognized command-line option '-Wno-enum-compare-switch' may have been intended to silence earlier diagnostics'
+Compilation failed:
+    source file: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-enum-compare-switch'
+===== BUILD LOG =====
+Change Dir: 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe -f Makefile cmTC_aa956/fast
+C:/PROGRA~1/MIFA7F~1/mingw64/bin/mingw32-make.exe  -f CMakeFiles\cmTC_aa956.dir\build.make CMakeFiles/cmTC_aa956.dir/build
+mingw32-make.exe[1]: Entering directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_aa956.dir/src.cxx.obj
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE   -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-enum-compare-switch -o CMakeFiles\cmTC_aa956.dir\src.cxx.obj -c F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx
+F:\opencv-4.5.5\build\CMakeFiles\CMakeTmp\src.cxx:1: warning: ignoring '#pragma  ' [-Wunknown-pragmas]
+    1 | #pragma
+      | 
+cc1plus.exe: note: unrecognized command-line option '-Wno-enum-compare-switch' may have been intended to silence earlier diagnostics
+Linking CXX executable cmTC_aa956.exe
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_link_script CMakeFiles\cmTC_aa956.dir\link.txt --verbose=1
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_aa956.dir/objects.a
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\ar.exe qc CMakeFiles\cmTC_aa956.dir/objects.a @CMakeFiles\cmTC_aa956.dir\objects1.rsp
+C:\PROGRA~1\MIFA7F~1\mingw64\bin\G__~1.EXE    -fsigned-char -W -Wall -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Wformat -Werror=format-security -Winit-self -Wpointer-arith -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -Wno-long-long -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles\cmTC_aa956.dir/objects.a -Wl,--no-whole-archive -o cmTC_aa956.exe -Wl,--out-implib,libcmTC_aa956.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cmTC_aa956.dir\linkLibs.rsp
+mingw32-make.exe[1]: Leaving directory 'F:/opencv-4.5.5/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+

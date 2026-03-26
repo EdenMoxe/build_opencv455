@@ -1,0 +1,1 @@
+-I"F:/opencv-4.5.5/build" -I"F:/opencv-4.5.5/modules/photo/include" -I"F:/opencv-4.5.5/build/modules/photo" -I"F:/opencv-4.5.5/modules/core/include" -I"F:/opencv-4.5.5/modules/imgproc/include"
